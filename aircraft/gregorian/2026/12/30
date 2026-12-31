@@ -1,0 +1,28 @@
+{
+  "arrivals": {
+    "VRH6807": {
+      "flight_number": "VRH6807",
+      "registration": "EP-VAT",
+      "type": null,
+      "icao24": "735834",
+      "tracked_from": "2026-12-30T15:03:35+03:30",
+      "tracked_to": "2026-12-30T15:03:41+03:30",
+      "sources": [
+        "adsb.lol"
+      ]
+    }
+  },
+  "departures": {
+    "VRH6806": {
+      "flight_number": "VRH6806",
+      "registration": "EP-VAT",
+      "type": "B733",
+      "icao24": "735834",
+      "tracked_from": "2026-12-30T16:40:24+03:30",
+      "tracked_to": "2026-12-30T18:42:39+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  }
+}
